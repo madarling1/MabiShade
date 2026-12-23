@@ -12,7 +12,7 @@
 
 ## 설치하기
 
-**[MabiShade 1.5.8 설치 파일](./release/latest)**
+**[MabiShade 1.5.8 설치 파일](https://github.com/madarling1/MabiShade/releases/latest)**
 
 Windows 64비트, DirectX 11, .NET Framework 4.8 환경에서 사용합니다. 설치 프로그램이 **ReShade 6.9.1 전체 애드온 지원판**을 확인하고 필요하면 자동으로 설치합니다.
 
